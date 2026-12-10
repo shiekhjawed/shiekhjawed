@@ -63,7 +63,7 @@
 | Project | Description | Tech | Live Demo |
 |---|---|---|---|
 | **Personal Portfolio** | Clean and responsive portfolio showcasing my skills and projects. | Next.js, Tailwind CSS | [Live Demo](https://next-portfolio-six-bay.vercel.app/) |
-| **Resume Maker** | Full-stack resume builder application that allows users to create and manage professional resumes, with backend file handling and database integration. | React, Node.js, Express.js, MongoDB, Multer, Axios, Railway | [Live Demo](/https://my-react-app-orpin.vercel.app/) |
+| **Resume Maker** | Full-stack resume builder application that allows users to create and manage professional resumes, with backend file handling and database integration. | React, Node.js, Express.js, MongoDB, Multer, Axios, Railway | [Live Demo](https://my-react-app-orpin.vercel.app/) |
 | **Vite + React + GSAP Animation** | Modern and fast user interface with smooth GSAP animations. | React, Tailwind CSS, Vite, GSAP, jQuery | [Live Demo](https://wite-komi.vercel.app/) |
 | **Vite + React + Tailwind** | Modern responsive interface built with React and Tailwind CSS. | React, Tailwind CSS, Vite | [Live Demo](https://veet-84zn.vercel.app/) |
 | **Firebase Auth App** | Authentication application with login and signup functionality. | React, Firebase | [Live Demo](https://sign-f-irebase.vercel.app/) |
